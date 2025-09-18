@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Fitness_tracekr</string>
+    <string name="login_email_label">Email</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_forgot_password">Forgot Password?</string>
+    <string name="login_login_button">Login</string>
+    <string name="login_signup_button">Sign Up</string>
+    <string name="login_app_logo_content_description">App Logo</string>
+    <string name="login_login_toast">Login Clicked</string>
+    <string name="login_signup_toast">Sign Up Clicked</string>
+</resources>
