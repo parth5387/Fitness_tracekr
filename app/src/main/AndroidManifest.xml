@@ -14,12 +14,9 @@
 
         <activity
             android:name=".LoginActivity"
-            android:exported="true" 
+            android:exported="false" 
             android:theme="@style/Theme.App.Starting">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
+            <!-- Launcher intent filter moved to ProfileGoalsActivity for testing -->
         </activity>
 
         <activity
@@ -35,7 +32,12 @@
         
         <activity 
             android:name=".ProfileGoalsActivity"
-            android:exported="false" />
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
 
         <activity
             android:name=".WelcomeActivity"
